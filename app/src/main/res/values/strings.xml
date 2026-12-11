@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Layouts</string>
+
+    <!-- Pantalla principal (activity_main.xml) -->
+    <string name="titulo_home">Android APP</string>
+    <string name="btn_ventana2">Ventana 2</string>
+    <string name="btn_ejercicio1">Ej. 1 - LinearLayout</string>
+    <string name="btn_ejercicio2">Ej. 2 - RelativeLayout</string>
+    <string name="btn_ejercicio3">Ej. 3 - ConstraintLayout</string>
+    <string name="btn_ejercicio4">Ej. 4 - FrameLayout</string>
+    <string name="btn_ejercicio5">Ej. 5 - GridLayout</string>
+
+
+    <!-- Ventana 2 (activity_home2.xml) -->
+    <string name="titulo_home2">Ventana de Home</string>
+    <string name="texto_home2_1">Texto 1</string>
+    <string name="texto_home2_2">Texto 2</string>
+    <string name="btn_regresar_home">Regresar Home</string>
+
+
+</resources>
